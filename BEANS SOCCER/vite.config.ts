@@ -1,0 +1,2 @@
+import {defineConfig} from 'vite'
+export default defineConfig({server:{proxy:{'/api/auth':'http://127.0.0.1:8787','/ws':{target:'ws://127.0.0.1:8787',ws:true}}},build:{chunkSizeWarningLimit:850}})

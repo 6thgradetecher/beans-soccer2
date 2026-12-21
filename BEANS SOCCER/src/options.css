@@ -1,0 +1,66 @@
+.bs-options {
+  color:#fff; font:600 16px/1.25 Barlow, sans-serif; text-align:left;
+  letter-spacing:normal; text-transform:none; --op-gold:#ffca37; --op-border:#ffffff1f
+}
+.bs-options * { box-sizing:border-box }
+.bs-options h3 {
+  display:flex; justify-content:space-between; align-items:center;
+  font:400 21px/1.25 Anton, Impact, sans-serif; text-transform:uppercase;
+  letter-spacing:.55px; margin:19px 0 6px; color:#fff
+}
+.bs-options h3:first-child { margin-top:3px }
+.bs-options h3 small { font:600 14px Barlow, sans-serif; color:var(--op-gold); text-transform:none }
+.bs-options p { margin:10px 0; color:#d5d9df; font:600 15px/1.4 Barlow, sans-serif; letter-spacing:.05px }
+.bs-options :is(button,select) {
+  font:600 16px/1.2 Barlow, sans-serif; text-transform:none; color:#fff;
+  background:#282e36; min-height:40px; border:1px solid var(--op-border); border-radius:7px;
+  padding:9px 12px; text-align:left; cursor:pointer; letter-spacing:.05px;
+  width:auto; transform:none; box-shadow:none; text-shadow:none
+}
+.bs-options button {display:flex;align-items:center;justify-content:space-between;gap:7px}
+.bs-options button:hover { background:#393f49 }
+.bs-options :is(button,select,input):focus-visible {outline:2px solid #fff;outline-offset:2px}
+.bs-options .opt-primary,.bs-options .opt-tabs button[aria-pressed=true] {
+  background:var(--op-gold); border-color:var(--op-gold); color:#171b21; font-weight:800
+}
+.bs-options .opt-primary:hover { background:#ffdc74 }
+.bs-options .opt-primary span { color:#171b21; font-size:12px }
+.bs-options button span {color:var(--op-gold); font-size:20px; margin-left:auto}
+.bs-options :is(.opt-actions,.opt-tabs,.opt-drills) {display:grid; grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.bs-options .opt-tabs {grid-template-columns:repeat(3,minmax(0,1fr))}
+.bs-options .opt-tabs button {justify-content:center; padding-inline:5px}
+.bs-options .opt-drills {grid-template-columns:1fr; gap:5px}
+.bs-options .opt-drills button {justify-content:flex-start}
+.bs-options .opt-drills b {font:400 16px Anton,sans-serif; width:24px; color:#a8b1be}
+.bs-options .opt-foot {margin-top:18px}
+.bs-options :is(label,.opt-map,.opt-keyhead,.opt-remap button) {
+  display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:46px;
+  border:0; border-bottom:1px solid var(--op-border); padding:5px 0;
+  width:100%; font:600 16px/1.2 Barlow,sans-serif; text-transform:none; letter-spacing:0; margin:0
+}
+.bs-options .opt-remap button {background:transparent; border-radius:0}
+.bs-options .opt-remap button:hover {background:#ffffff09}
+.bs-options .opt-keyhead {margin-top:14px; color:#fff}
+.bs-options .opt-keyhead button {font-size:14px; min-height:35px; padding:6px 9px; color:var(--op-gold)}
+.bs-options .opt-level {display:grid;grid-template-columns: minmax(90px,1fr) minmax(86px,40%) 48px}
+.bs-options output {font:600 15px Barlow,sans-serif; text-align:right; color:var(--op-gold)}
+.bs-options input[type=range] {width:100%;min-width:0; padding:0; margin:0; accent-color:var(--op-gold)}
+.bs-options input[type=checkbox] {
+  appearance:none; width:44px; height:24px; margin:0; border-radius:20px; border:none;
+  display:grid; padding:3px; align-items:center; background:#535d69; cursor:pointer
+}
+.bs-options input[type=checkbox]:before { content:""; width:18px;height:18px;border-radius:50%;background:white;display:block }
+.bs-options input[type=checkbox]:checked { background:var(--op-gold) }
+.bs-options input[type=checkbox]:checked:before { margin-left:20px; background:#171b21 }
+.bs-options kbd {
+  font:700 14px/1 Barlow,sans-serif; background:#2c323b; border-radius:5px;
+  padding:6px 10px; color:#fff; display:inline-block; border:1px solid #ffffff2e;
+  border-bottom-width:3px; min-width:32px; text-align:center
+}
+.bs-options select { max-width:63%; padding:6px 10px; min-height:36px; text-overflow:ellipsis }
+.bs-options p[role=status]:not(:empty) { position:sticky; bottom:0; color:var(--op-gold); background:#171b21; padding:10px 0 }
+@media (max-width:430px) {
+  .bs-options :is(button,select) {font-size:14px;padding-inline:9px}
+  .bs-options .opt-tabs button {font-size:14px}
+}
+

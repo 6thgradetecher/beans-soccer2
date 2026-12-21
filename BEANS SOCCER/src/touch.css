@@ -1,0 +1,53 @@
+#touch { display:none }
+#touch.on-touch {
+  display:block; position:fixed; inset:64px 0 0; z-index:8;
+  pointer-events:none; user-select:none; -webkit-user-select:none;
+  -webkit-tap-highlight-color:transparent; -webkit-touch-callout:none;
+  --unit:clamp(42px,min(6.55vw,14.5vh),69px)
+}
+#touch .move-zone {
+  position:absolute; inset:0 50% 0 0; touch-action:none; pointer-events:auto
+}
+#touch .stick-pad {
+  position:absolute; width:calc(2.3 * var(--unit)); aspect-ratio:1;
+  left:calc(1.85 * var(--unit) + env(safe-area-inset-left)); top:calc(100% - 1.87 * var(--unit) - env(safe-area-inset-bottom));
+  transform:translate(-50%,-50%); display:grid; place-items:center;
+  border:2px solid #ffffffaa; border-radius:50%; background:#07151d63; opacity:.78
+}
+#touch .stick-pad i {
+  display:block; width:43%; aspect-ratio:1; background:#ffffffc9;
+  box-shadow:0 2px 8px #010d183d; border-radius:50%
+}
+#touch .right-pad {
+  position:absolute; right:calc(14px + env(safe-area-inset-right)); bottom:calc(14px + env(safe-area-inset-bottom));
+  width:calc(4.45 * var(--unit)); height:calc(3.4 * var(--unit))
+}
+#touch .right-pad button {
+  box-sizing:border-box; position:absolute; z-index:1; pointer-events:auto; touch-action:none;
+  width:var(--unit); height:var(--unit); min-width:0; min-height:0; padding:0; margin:0;
+  border:1.5px solid #ffffffb0; border-radius:50%; box-shadow:0 2px 8px #09161f36;
+  color:white; background:#0a1424a8; text-align:center; display:grid; place-items:center;
+  font:800 calc(.215 * var(--unit))/1 system-ui,sans-serif; text-transform:uppercase; letter-spacing:0;
+  -webkit-user-select:none; transform:none
+}
+#touch button[data-slot=shoot] {
+  right:0; bottom:calc(.3 * var(--unit)); background:#c6ff46eb;
+  color:#0d1b1a; width:calc(1.52 * var(--unit)); height:calc(1.52 * var(--unit));
+  border:2px solid #e6ffab; font-size:calc(.29 * var(--unit))
+}
+#touch button[data-slot=pass] { right:calc(1.67 * var(--unit)); bottom:0 }
+#touch button[data-slot=j] { right:calc(1.64 * var(--unit)); bottom:calc(1.13 * var(--unit)) }
+#touch button[data-slot=l] { right:calc(.56 * var(--unit)); bottom:calc(1.99 * var(--unit)) }
+#touch button[data-slot=k] { right:calc(2.77 * var(--unit)); bottom:calc(.82 * var(--unit)) }
+#touch button[data-slot=sprint] { right:calc(2.77 * var(--unit)); bottom:calc(1.97 * var(--unit)) }
+#touch button[data-slot=placed] { right:calc(1.66 * var(--unit)); bottom:calc(2.26 * var(--unit)) }
+#touch button[data-slot=c] { right:calc(3.86 * var(--unit)); bottom:calc(1.33 * var(--unit)) }
+#touch .right-pad button.held, #touch .right-pad button[aria-pressed=true] {
+  background:#fff; color:#101c24; scale:.92
+}
+@media(orientation:portrait) {
+  #touch.on-touch{--unit:clamp(36px,11vw,58px)}
+  #touch .stick-pad {left:29%}
+  #touch .right-pad {right:7px}
+}
+

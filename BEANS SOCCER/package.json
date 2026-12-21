@@ -1,0 +1,30 @@
+{
+ "name": "beans-soccer",
+ "version": "1.0.0",
+ "private": true,
+ "type": "module",
+ "scripts": {
+  "dev": "vite",
+  "build": "vite build",
+  "start": "tsx server.ts",
+  "check": "tsc --noEmit",
+  "test": "tsx --test tests/*.test.ts"
+ },
+ "dependencies": {
+  "lucide": "^0.468.0",
+  "three": "0.180.0",
+  "tsx": "^4.20.6",
+  "ws": "^8.18.3"
+ },
+ "devDependencies": {
+  "@fontsource/anton": "^5.2.6",
+  "@fontsource/barlow": "^5.2.6",
+  "@fontsource/barlow-condensed": "^5.2.6",
+  "@types/node": "^24.5.2",
+  "@types/three": "0.180.0",
+  "@types/ws": "^8.18.1",
+  "playwright-core": "^1.55.0",
+  "typescript": "^5.9.2",
+  "vite": "^7.1.6"
+ }
+}
